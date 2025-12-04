@@ -18,8 +18,9 @@ The goal is to provide a clear, visual view of customer segments for a shopping 
    - Tell the story behind each customer segment.
 
 > This repo contains the **Power BI part** of the project.  
-> The Python / K-Means code is in a separate repository:  
-> `mall-customers-kmeans-pca` (link it here once published).
+> > The Python / K-Means code is in a separate repository:  
+> [`mall-customers-kmeans-pca`](https://github.com/moiseslobayza/mall-customers-kmeans-pca)
+
 
 ---
 
